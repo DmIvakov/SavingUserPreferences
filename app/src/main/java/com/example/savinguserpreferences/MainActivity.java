@@ -34,7 +34,7 @@ public class MainActivity extends AppCompatActivity {
         EditText editText = findViewById(R.id.editText);
         editText.setText(text);
 
-        boolean check = appPrefs.getBoolean("checkBox", false);
+        boolean check = appPrefs.getBoolean("checkbox", false);
         CheckBox checkBox = findViewById(R.id.regulamin);
         checkBox.setChecked(check);
     }
